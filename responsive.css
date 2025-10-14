@@ -66,17 +66,23 @@
     font-size: 18px;
   }
   .sec2 {
-    height: 150vh;
+    height: 100vh;
   }
   .div4a {
     padding: 0% 2%;
     gap: 40px;
   }
   .sec2b {
-    height: 80vh;
+    height: 58vh !important;
   }
-  .div-ft7>img{
+  .div-ft7 > img {
     width: 2%;
+  }
+  .div2e {
+    height: 40vh;
+  }
+  .body-content {
+    height: 80vh;
   }
 }
 @media screen and (max-width: 821px) {
@@ -110,15 +116,15 @@
   .div3a > h2 {
     font-size: 38px;
   }
-  .span3a>img{
+  .span3a > img {
     width: 30%;
   }
   .sec2b {
     height: 55vh !important;
-}
-.div4d > h2 {
+  }
+  .div4d > h2 {
     font-size: 40px;
-}
+  }
 }
 @media screen and (max-width: 768px) {
   .div1b > h1 {
@@ -167,6 +173,52 @@
     font-size: 16px;
   }
 }
+@media screen and (min-width: 429px) and (max-width: 490px) {
+  .body-content {
+    height: 55vh;
+  }
+  .div1a {
+    height: 32vh;
+  }
+  .div2d {
+    flex-wrap: wrap;
+    gap: 15px;
+    height: 90vh;
+  }
+  .div2e {
+    height: 30vh;
+    width: 80%;
+  }
+  .div2f > h1 {
+    font-size: 20px;
+    font-weight: 700;
+  }
+  .div2f > p {
+    font-size: 15px;
+    width: 100%;
+  }
+  .div2e > a {
+    font-size: 15px;
+  }
+  .div2b {
+    height: 44vh;
+  }
+  .sec2 {
+    height: 130vh;
+  }
+  .sec2b {
+    height: 75vh !important;
+  }
+
+  .div4a {
+    margin-top: 20vh;
+    height: 89vh;
+  }
+  .div2a {
+    font-size: 9px;
+    margin: 4vh 0;
+  }
+}
 @media screen and (max-width: 430px) {
   .nav-items {
     font-size: 10px;
@@ -199,6 +251,7 @@
   .div2a {
     font-size: 9px;
     gap: 6%;
+    margin: 5vh 0;
   }
   .div2c > h1 {
     font-size: 22px;
@@ -239,7 +292,7 @@
   .sec2b {
     height: 62vh !important;
   }
-  .div-ft7>img{
+  .div-ft7 > img {
     width: 4%;
   }
 }
@@ -333,9 +386,6 @@
   .div2a {
     height: 20vh;
   }
-  .div2d {
-    height: 180vh;
-  }
   .div2b {
     height: 20vh;
   }
@@ -366,6 +416,8 @@
   }
   .div2d {
     flex-wrap: wrap;
+    height: 180vh;
+    overflow: hidden;
   }
   .card1 {
     transform: rotate(-7deg);
@@ -378,9 +430,6 @@
   }
   .sec2 {
     height: 195vh;
-  }
-  .div2d {
-    overflow: hidden;
   }
   .div2e {
     height: 44vh;
@@ -420,6 +469,7 @@
   }
   .div2d {
     flex-wrap: wrap;
+    height: 180vh;
   }
   .card1 {
     transform: rotate(-7deg);
@@ -470,6 +520,9 @@
   .div4a {
     height: 122vh;
   }
+  .div2b {
+    height: 42vh;
+  }
 }
 @media screen and (max-width: 361px) {
   .div1b > p {
@@ -502,10 +555,13 @@
   .sec2b {
     height: 170vh;
   }
-      .sec1-cta {
-        font-size: 10px;
-    }
-    .div-ft7>img{
+  .sec1-cta {
+    font-size: 10px;
+  }
+  .div-ft7 > img {
     width: 5%;
+  }
+  .div2b {
+    height: 42vh;
   }
 }
